@@ -193,7 +193,9 @@ Record both the raw weighted score and the final (post-gating) category on the s
 
 ## 8. Scorecard Template
 
-A ready-to-use scorecard is provided at [`templates/data-source-assessment-scorecard.csv`](templates/data-source-assessment-scorecard.csv). One completed scorecard per source per assessment cycle. Store completed scorecards with the source inventory so trends are visible over time.
+A ready-to-use Excel workbook is provided at [`templates/data-source-maturity-framework.xlsx`](templates/data-source-maturity-framework.xlsx). It contains four sheets — Overview, Scorecard (per-source assessment with automatic score, gating, and category calculation), Source Inventory (all sources in one list with automatic categorization and next-reassessment dates), and Scoring Guide (the level descriptions from section 4). A plain CSV version of the scorecard is also available at [`templates/data-source-assessment-scorecard.csv`](templates/data-source-assessment-scorecard.csv).
+
+One completed scorecard per source per assessment cycle. Store completed scorecards with the source inventory so trends are visible over time.
 
 ### Quick reference — worked example
 
