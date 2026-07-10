@@ -1,0 +1,32 @@
+Section,Field,Value
+Source details,Source name,
+Source details,Source ID (from inventory),
+Source details,Source owner,
+Source details,Data steward,
+Source details,Reports that consume this source,
+Source details,Assessment date,
+Source details,Assessor,
+Source details,Previous category (if any),
+
+Dimension,Weight,Score (1-5),Weighted points (score x weight),Justification / evidence
+D1 Governance & Ownership,0.15,,,
+D2 Data Quality,0.20,,,
+D3 Timeliness & Freshness,0.15,,,
+D4 Delivery & Integration,0.10,,,
+D5 Documentation & Metadata,0.10,,,
+D6 Reliability & Continuity,0.10,,,
+D7 Security & Compliance,0.10,,,
+D8 Lineage & Auditability,0.10,,,
+Total,1.00,,"=sum of weighted points; weighted score % = total / 5 x 100",
+
+Result,Field,Value
+Result,Weighted score (%),
+Result,Gating rule triggered (none / rule 1 / rule 2 / rule 3),
+Result,Final category (Mature / Medium Maturity / Less Mature),
+Result,Approved by (Data Office manager),
+Result,Approval date,
+
+Improvement plan (required if below Mature),Action,Target dimension,Owner,Target date
+Improvement plan,,,,
+Improvement plan,,,,
+Improvement plan,,,,
