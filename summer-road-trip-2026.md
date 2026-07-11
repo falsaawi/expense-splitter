@@ -10,7 +10,21 @@ order means **no backtracking**: you cross into Switzerland once at Chamonix/Mar
 sweep east over the Bernese Oberland and central Switzerland, drop south to Lugano,
 and return west through the Valais (Simplon Pass) straight toward Geneva.
 
-Total driving: ~750 km spread over 5 transfer days — no single leg over ~4.5 h.
+Total driving: ~865 km spread over 6 transfer days — no single leg over ~4h45.
+
+## Driving legs at a glance
+
+| # | Leg | Date | Distance | Time | Route |
+|---|---|---|---|---|---|
+| 1 | Annecy → Chamonix | Aug 7 | ~100 km | ~1h15 | A41/A40 Route Blanche |
+| 2 | Chamonix → Grindelwald | Aug 10 | ~190 km | ~3h15 | Scenic via Martigny + Grimsel Pass (fast alt: ~250 km / ~3h via Montreux–Bern) |
+| 3 | Grindelwald → Interlaken | Aug 13 | ~20 km | ~30 min | Valley road |
+| 4 | Interlaken → Engelberg | Aug 15 | ~75 km | ~1h15 | Brünig Pass (optional Lucerne detour +~1h) |
+| 5 | Engelberg → Lugano | Aug 17 | ~150 km | ~2h15 | A2 Gotthard tunnel (Tremola pass alt +45 min) |
+| 6 | Lugano → Geneva | Aug 20 | ~330 km | ~4h45 | A2 → Simplon Pass → Rhône valley → Montreux |
+
+Times are normal-conditions estimates — in August add buffer for the Gotthard
+tunnel (can queue 1h+) and the Chamonix valley on Saturdays.
 
 ## Itinerary
 
