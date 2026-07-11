@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PDF Report Extractor</title>
+  <meta name="description" content="Batch-extract patient data from lab report PDFs and export to Excel." />
+  <link rel="icon" href="../icon.svg" />
+  <link rel="stylesheet" href="./extractor.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">📄</span>
+      <div>
+        <h1>PDF Report Extractor</h1>
+        <p class="tagline">Batch-extract patient data &amp; export to Excel — runs entirely in your browser.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- Upload -->
+    <section id="dropzone" class="dropzone" tabindex="0" aria-label="Upload PDF files">
+      <input id="fileInput" type="file" accept="application/pdf" multiple hidden />
+      <div class="dz-inner">
+        <div class="dz-icon">⬆️</div>
+        <p class="dz-title">Drag &amp; drop PDF files here</p>
+        <p class="dz-sub">or <button id="browseBtn" type="button" class="link">browse your computer</button></p>
+        <p class="dz-hint">Batch upload supported · Two-patient reports are split into two rows · Nothing leaves your device</p>
+      </div>
+    </section>
+
+    <!-- Controls -->
+    <section id="controls" class="controls hidden">
+      <div class="filecount"><strong id="fileCount">0</strong> file(s) queued</div>
+      <div class="actions">
+        <button id="processBtn" class="btn primary">Extract data</button>
+        <button id="clearBtn" class="btn ghost">Clear</button>
+      </div>
+    </section>
+
+    <!-- Progress -->
+    <div id="progress" class="progress hidden">
+      <div class="bar"><span id="barFill"></span></div>
+      <span id="progressText">Processing…</span>
+    </div>
+
+    <!-- Results -->
+    <section id="results" class="results hidden">
+      <div class="results-head">
+        <div>
+          <h2>Extracted records</h2>
+          <p class="summary"><strong id="patientCount">0</strong> patient row(s) from <strong id="sourceCount">0</strong> file(s)</p>
+        </div>
+        <div class="export-actions">
+          <button id="xlsxBtn" class="btn primary">⬇ Export to Excel</button>
+          <button id="csvBtn" class="btn ghost">Export CSV</button>
+        </div>
+      </div>
+
+      <div id="warnings" class="warnings hidden"></div>
+
+      <div class="table-scroll">
+        <table id="dataTable">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="editable-hint">Tip: click any cell to correct a value before exporting.</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>All processing happens locally in your browser — no files are uploaded to any server.</span>
+  </footer>
+
+  <script src="./vendor/xlsx.full.min.js"></script>
+  <script type="module" src="./extractor.js"></script>
+</body>
+</html>
